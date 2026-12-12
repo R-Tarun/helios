@@ -1,6 +1,6 @@
 # Helios (`helios-harness` & `helios-runner`)
 
-Multi-cluster Kubernetes operations harness featuring a centralized Python agent loop with a **Human-in-the-Loop (HITL)** approval gate and per-cluster **Model Context Protocol (MCP)** runners over Streamable HTTP (`/mcp`).
+Multi-cluster Kubernetes operations and incident response harness featuring a centralized Python agent loop with a **Human-in-the-Loop (HITL)** approval gate and per-cluster **Model Context Protocol (MCP)** runners over Streamable HTTP (`/mcp`).
 
 ---
 
